@@ -1,0 +1,2 @@
+- [Project Stack](project_stack.md) — React 19 + Tailwind v4 + Vite 6, npm test/typecheck 스크립트 없음
+- [QA Findings 2026-06-10](qa_findings_20260610.md) — Home 화면 QA 결과: test 파일 17개 누락, composite utility 미사용 5건, icons.tsx 하드코딩 색상
